@@ -1,0 +1,30 @@
+{
+  "name": "video-doctor",
+  "version": "0.3.3",
+  "description": "Zero-dependency local video freeze & black-gap review helper using an orientation-adaptive 576-tile streaming motion detector.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "video-doctor": "./video-doctor.mjs"
+  },
+  "scripts": {
+    "test": "node --test test-tile-engine.mjs",
+    "test:tile": "node --test test-tile-engine.mjs",
+    "test:adversarial": "node test-adversarial.mjs --samples-dir ./clean-run/samples --reports-dir ./clean-run/reports --guard-path ./tools/privacy-guard.mjs",
+    "guard": "node tools/privacy-guard.mjs .",
+    "samples": "node generate-samples.mjs --samples-dir ./clean-run/samples --ab-dir ./clean-run/reports/ab-blind-kit",
+    "benchmark": "node run-benchmark.mjs --samples-dir ./clean-run/samples --reports-dir ./clean-run/reports"
+  },
+  "keywords": [
+    "video",
+    "ffmpeg",
+    "freeze-detection",
+    "black-frame",
+    "video-qa",
+    "creator-tools",
+    "zero-dependencies"
+  ]
+}

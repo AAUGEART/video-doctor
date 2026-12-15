@@ -1,0 +1,16 @@
+node_modules/
+clean-run/
+output/
+reports/
+samples/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.html
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
